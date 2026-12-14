@@ -1,0 +1,258 @@
+{
+  "format": "xtapp-studio-project-archive",
+  "version": 1,
+  "project": {
+    "sourceProjectId": "2791d82d-cc56-4bcb-b440-e2d41de7712d",
+    "name": "硬件仪表",
+    "device": "x4_pro",
+    "manifest": {
+      "app_id": "u-69509741",
+      "display_name": "硬件仪表",
+      "display_names": {
+        "zh": "硬件仪表",
+        "en": "Hardware Meter"
+      },
+      "version": "1.0.0",
+      "api": "2.26",
+      "entry": "index.lua",
+      "permissions": [
+        "net"
+      ],
+      "display": {
+        "orientation": "system"
+      },
+      "preload_assets": [
+        "app_icon_s_3",
+        "app_icon_l",
+        "splash"
+      ],
+      "author": "Mark",
+      "description": "局域网硬件监控：清晰仪表、趋势监控和极简文字三种显示方式。附带 Mac 采集脚本，把阅星曈当作电脑硬件监测副屏。",
+      "data_files": [],
+      "app_icon_s": "app_icon_s_3",
+      "app_icon_l": "app_icon_l",
+      "splash": "splash"
+    },
+    "assetRefs": {
+      "app_icon_l": {
+        "bpp": 1,
+        "contentHash": "d86aed491aabcd4d3b0f7bae09bec22696fcb598201ee0b450c8b90af425ef86",
+        "height": 150,
+        "key": "app_icon_l",
+        "width": 200
+      },
+      "app_icon_s": {
+        "bpp": 1,
+        "contentHash": "3bed657c6f715eda3f1c01cb6e8be9a3a733903d0f96df99e61c6e556a5153a5",
+        "height": 100,
+        "key": "app_icon_s",
+        "width": 100
+      },
+      "app_icon_s_3": {
+        "bpp": 1,
+        "contentHash": "3bed657c6f715eda3f1c01cb6e8be9a3a733903d0f96df99e61c6e556a5153a5",
+        "height": 100,
+        "key": "app_icon_s_3",
+        "width": 100
+      },
+      "splash": {
+        "bpp": 1,
+        "contentHash": "e98fa5daeb496ed90e9fa30dd526bf9812ed1e8885193af7288b3c294cd9ff50",
+        "height": 225,
+        "key": "splash",
+        "width": 400
+      },
+      "app_icon_l_matte": {
+        "key": "app_icon_l_matte",
+        "width": 200,
+        "height": 150,
+        "bpp": 1,
+        "contentHash": "39c7b5584a26b10fa00a0d708e6cc07c51d744e35bade5ec6eafc72d8be23d1a"
+      },
+      "app_icon_s_2": {
+        "key": "app_icon_s_2",
+        "width": 100,
+        "height": 100,
+        "bpp": 1,
+        "contentHash": "3bed657c6f715eda3f1c01cb6e8be9a3a733903d0f96df99e61c6e556a5153a5"
+      },
+      "app_icon_s_2_matte": {
+        "key": "app_icon_s_2_matte",
+        "width": 100,
+        "height": 100,
+        "bpp": 1,
+        "contentHash": "e96bc4a52c46452f2cebd732d8c4c9136f26f842024f320bc7dc0903aff91cd0"
+      },
+      "app_icon_s_3_matte": {
+        "key": "app_icon_s_3_matte",
+        "width": 100,
+        "height": 100,
+        "bpp": 1,
+        "contentHash": "e96bc4a52c46452f2cebd732d8c4c9136f26f842024f320bc7dc0903aff91cd0"
+      },
+      "app_icon_s_matte": {
+        "key": "app_icon_s_matte",
+        "width": 100,
+        "height": 100,
+        "bpp": 1,
+        "contentHash": "e96bc4a52c46452f2cebd732d8c4c9136f26f842024f320bc7dc0903aff91cd0"
+      },
+      "splash_matte": {
+        "key": "splash_matte",
+        "width": 400,
+        "height": 225,
+        "bpp": 1,
+        "contentHash": "172ce68cf59d48ecb00342614f9f3cda0dad386a6dae4bb89d5cfeb7c92196da"
+      }
+    },
+    "folders": [],
+    "presentation": {
+      "storeCover": {
+        "key": "store_cover",
+        "mime": "image/png",
+        "width": 0,
+        "height": 0,
+        "path": "presentation/store_cover.png"
+      }
+    }
+  },
+  "sourceFiles": [
+    "docs/使用说明.md",
+    "docs/LUCIDE-LICENSE.txt",
+    "docs/mac_hw_server.py",
+    "domain/fonts.lua",
+    "domain/hw_app.lua",
+    "domain/hw_graphics.lua",
+    "domain/hw_state.lua",
+    "domain/hw_telemetry.lua",
+    "domain/hw_view.lua",
+    "domain/icon_data.lua",
+    "index.lua",
+    "lang/en.tsv",
+    "lang/zh.tsv",
+    "manifest.json"
+  ],
+  "assets": [
+    {
+      "key": "app_icon_l",
+      "width": 200,
+      "height": 150,
+      "bpp": 1,
+      "contentHash": "d86aed491aabcd4d3b0f7bae09bec22696fcb598201ee0b450c8b90af425ef86",
+      "process": {},
+      "xicPath": "assets/xic/app_icon_l.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_l_matte",
+      "width": 200,
+      "height": 150,
+      "bpp": 1,
+      "contentHash": "39c7b5584a26b10fa00a0d708e6cc07c51d744e35bade5ec6eafc72d8be23d1a",
+      "process": {},
+      "xicPath": "assets/xic/app_icon_l_matte.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_s",
+      "width": 100,
+      "height": 100,
+      "bpp": 1,
+      "contentHash": "3bed657c6f715eda3f1c01cb6e8be9a3a733903d0f96df99e61c6e556a5153a5",
+      "process": {},
+      "xicPath": "assets/xic/app_icon_s.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_s_2",
+      "width": 100,
+      "height": 100,
+      "bpp": 1,
+      "contentHash": "3bed657c6f715eda3f1c01cb6e8be9a3a733903d0f96df99e61c6e556a5153a5",
+      "process": {},
+      "xicPath": "assets/xic/app_icon_s_2.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_s_2_matte",
+      "width": 100,
+      "height": 100,
+      "bpp": 1,
+      "contentHash": "e96bc4a52c46452f2cebd732d8c4c9136f26f842024f320bc7dc0903aff91cd0",
+      "process": {},
+      "xicPath": "assets/xic/app_icon_s_2_matte.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_s_3",
+      "width": 100,
+      "height": 100,
+      "bpp": 1,
+      "contentHash": "3bed657c6f715eda3f1c01cb6e8be9a3a733903d0f96df99e61c6e556a5153a5",
+      "process": {},
+      "xicPath": "assets/xic/app_icon_s_3.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_s_3_matte",
+      "width": 100,
+      "height": 100,
+      "bpp": 1,
+      "contentHash": "e96bc4a52c46452f2cebd732d8c4c9136f26f842024f320bc7dc0903aff91cd0",
+      "process": {},
+      "xicPath": "assets/xic/app_icon_s_3_matte.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_s_matte",
+      "width": 100,
+      "height": 100,
+      "bpp": 1,
+      "contentHash": "e96bc4a52c46452f2cebd732d8c4c9136f26f842024f320bc7dc0903aff91cd0",
+      "process": {},
+      "xicPath": "assets/xic/app_icon_s_matte.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "splash",
+      "width": 400,
+      "height": 225,
+      "bpp": 1,
+      "contentHash": "e98fa5daeb496ed90e9fa30dd526bf9812ed1e8885193af7288b3c294cd9ff50",
+      "process": {},
+      "xicPath": "assets/xic/splash.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "splash_matte",
+      "width": 400,
+      "height": 225,
+      "bpp": 1,
+      "contentHash": "172ce68cf59d48ecb00342614f9f3cda0dad386a6dae4bb89d5cfeb7c92196da",
+      "process": {},
+      "xicPath": "assets/xic/splash_matte.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    }
+  ],
+  "exportedAt": "2026-12-14T07:18:46.548Z"
+}

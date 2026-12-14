@@ -1,0 +1,28 @@
+{
+  "app_id": "u-69509741",
+  "display_name": "硬件仪表",
+  "display_names": {
+    "zh": "硬件仪表",
+    "en": "Hardware Meter"
+  },
+  "version": "1.0.0",
+  "api": "2.26",
+  "entry": "index.lua",
+  "permissions": [
+    "net"
+  ],
+  "display": {
+    "orientation": "system"
+  },
+  "preload_assets": [
+    "app_icon_s_3",
+    "app_icon_l",
+    "splash"
+  ],
+  "author": "Mark",
+  "description": "局域网硬件监控：清晰仪表、趋势监控和极简文字三种显示方式。附带 Mac 采集脚本，把阅星曈当作电脑硬件监测副屏。",
+  "data_files": [],
+  "app_icon_s": "app_icon_s_3",
+  "app_icon_l": "app_icon_l",
+  "splash": "splash"
+}

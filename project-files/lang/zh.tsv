@@ -1,0 +1,36 @@
+app.title	硬件仪表
+status.connecting	连接中
+status.online	在线
+status.stale	历史数据
+status.offline	未连接
+status.updated	更新于 {time}
+label.mem	内存使用
+label.free	可用 {value} GB
+label.address	IP 地址 / 端口
+label.auto_off	自动刷新 OFF
+label.interval_sec	{n} 秒刷新
+menu.title	视图与设置
+menu.connection	连接设置
+menu.interval	刷新间隔
+interval.off	OFF
+interval.sec	{n}S
+hint.refresh	立即刷新
+hint.menu	视图与设置
+hint.menu_close	关闭菜单
+hint.digit	调整数字 {value}
+hint.increase	增加
+hint.decrease	减少
+err.timeout	连接超时
+err.no_net	网络未就绪
+err.busy	请求忙
+err.no_sensors	未识别到传感器
+err.format	数据格式异常
+err.http	HTTP {status}
+err.request	连接失败
+key.back	返回
+key.ok	确定
+key.left	左
+key.right	右
+key.up	上
+key.down	下
+label.no_data	等待数据

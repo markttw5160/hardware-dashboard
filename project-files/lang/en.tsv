@@ -1,0 +1,36 @@
+app.title	Hardware Meter
+status.connecting	Connecting
+status.online	Online
+status.stale	Last sample
+status.offline	Offline
+status.updated	Updated {time}
+label.mem	Memory
+label.free	{value} GB free
+label.address	IP address / port
+label.auto_off	Auto refresh OFF
+label.interval_sec	Every {n}s
+menu.title	Views and settings
+menu.connection	Connection
+menu.interval	Refresh rate
+interval.off	OFF
+interval.sec	{n}S
+hint.refresh	Refresh now
+hint.menu	Views and settings
+hint.menu_close	Close menu
+hint.digit	Adjust digit {value}
+hint.increase	Increase
+hint.decrease	Decrease
+err.timeout	Timed out
+err.no_net	Network not ready
+err.busy	Request busy
+err.no_sensors	No sensors found
+err.format	Bad data format
+err.http	HTTP {status}
+err.request	Connection failed
+key.back	BACK
+key.ok	OK
+key.left	LEFT
+key.right	RIGHT
+key.up	UP
+key.down	DOWN
+label.no_data	Waiting for data
